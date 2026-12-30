@@ -1,0 +1,5 @@
+# Public-snapshot scope (private release candidate)
+
+Source-level tests: python -m unittest -v test_env; lean Semantics.lean and the included certificates in a compatible Lean 4.29.0-rc8 environment; python oracle.py if requested separately. Models, raw blind results, generated executable artifacts and the rejected NativeProofAttempt.lean are intentionally withheld. Existing freeze/evaluate/run-policy paths expect original private checkpoints and raw artifacts not provided. This release is exact original source plus independent aggregates, not a fully reproducible frozen-model benchmark. GCC function bytes are not hardware latency or matched total compile-time; one shifted-family confidence interval includes zero.
+
+Original README and source remain byte-identical to their archive. Historical README reproduction instructions refer to the complete private artifact, not to this intentionally incomplete source-only snapshot. Archive SHA256: `355597bf23e9fb672b8204532bfb9854e583fdbe94dad3e22b3fcffc7c520c86`. No source tuning or new training was performed for this packaging task.

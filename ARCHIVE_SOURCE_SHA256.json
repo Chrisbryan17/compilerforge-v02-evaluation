@@ -1,0 +1,35 @@
+{
+  "archive": "CompilerForge-v0.2-Native-Verified-Evidence.zip",
+  "files": {
+    "BlindCertificates.lean": "a3fcf1c911856071ef4b1b1a11bc26c84ca3efa983b4f03cbff662ee0bb68c29",
+    "DevCertificate.lean": "e9ab464bb303ddbe87e894338d91da5bb7f6610795b548376b03d58614ce4752",
+    "HISTORICAL_README.md": "a97be0268c8484e7b0832ab345a73c7da8897c6fabbcac3faa729228ea6bf298",
+    "RESULTS.md": "fc4328d4d5f471bdd8dcd9c3391536729e2c467e930d4df29648cdb5cdc3ea72",
+    "Semantics.lean": "6ff1e2fd266de6a5fb7b36b077363e1aff1cf25ebb055beead12a22db4098ecb",
+    "Trial.lean": "1ea20cffc005f77f1356015cebe1d29404eedbd122618152d67d37d092f537fc",
+    "audit_receipt.py": "e4d178d4ac730d9dcc1d984a153513da201c621839ab20bd0aac8bb136aa55c2",
+    "certificates.py": "afcece59f69335f94804678cb47389ffebff54ad33440cbac171e9d5d0f45e07",
+    "env.py": "6f77eab1cb785f9a0b89b5b61bf2184ed1f1a8952986d1ec0719ec13ceaa0e54",
+    "evaluate.py": "68d7f3ecbf7b97ade87d1a4e89bc26b934a53ff5833fc527c0cc078a95a3dacd",
+    "freeze.py": "3e53b5bfa245890c87b05da5d8552b78d80bf28875860efabd320cf886cca9f7",
+    "independent-audit.json": "e9bb7b8933a802be58fa0c6d093c55be48449c7ee7a34216f14e2685831cefc8",
+    "ir.py": "be551c56bdde4b74d2e58b1506c12c2f4fc1907045d715d79b3a59a1b7bfc5a9",
+    "make_lean.py": "cc2353cf7e0cdf25d27defe6d30e2d30c82155fcd4cd869652f0ffafa3b9b82b",
+    "native-size-statistics.json": "92d5432850284c14c4bb0ef495317d70d7e42bb618fc51e9e7343b046588925e",
+    "native.py": "cf7f6311b24c83d0b6fe1eb904f231297e12a8880023e5909a7cea0de7ac9f17",
+    "oracle.py": "5bc40c77a0ad6182cc4500380de172dbecfcf526468699c7a1bc7621fd38ba78",
+    "progress.py": "6e7a8f2bdbddc9724346ea063a77ddbf72184877297e92a57ece87a1a1c763bf",
+    "run_policy.py": "176053ff5490c124efb90d25c990757173a2c527dedc4aed498092de316026e0",
+    "search.py": "0d65c349883c596b6b63f9e73e67a152544d9a8642271bdf77017920961d7fb7",
+    "search_v2.py": "84b25c898ecabd43918ba154d46e0495e01ece3777760d7ae1d1db693953b0e3",
+    "size_stats.py": "44aa15846710b04759ee12feddd2c460e1123d3c55268285edf83b05861fc6b0",
+    "test_env.py": "37199ed8aba535b4e5c618a39f697f85de5fe07f35dd7797bf89260c41687cbe",
+    "train.py": "e795f91bd712e887f951996e83aef328122777d754e347fb6c80d4b314126a5a",
+    "train_v2.py": "7ed36990bddee5c8be871262396b88738adaf89832f458fee742132eb1ac27d9",
+    "verify.py": "daa07d7093ab436c7b546deaa2fc62399df281c9dc781ff7b5848b362b7c3a02"
+  },
+  "original_path_map": {
+    "HISTORICAL_README.md": "README.md"
+  },
+  "sha256": "355597bf23e9fb672b8204532bfb9854e583fdbe94dad3e22b3fcffc7c520c86"
+}

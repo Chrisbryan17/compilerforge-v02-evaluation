@@ -1,0 +1,31 @@
+{
+  "frozen_hashes": 22,
+  "unique_blind_workloads": 192,
+  "traces": 1152,
+  "steps": 5070,
+  "independent_intermediate_vm_input_checks": 324480,
+  "mutants_rejected": 1152,
+  "independent_fresh_native_input_checks": 98304,
+  "means": {
+    "heldout": {
+      "cost": 13.427083333333334,
+      "heuristic": 14.40625,
+      "grid": 13.40625,
+      "grid2": 13.458333333333334,
+      "seed91": 13.010416666666666,
+      "seed92": 13.010416666666666
+    },
+    "shifted": {
+      "cost": 9.90625,
+      "heuristic": 10.541666666666666,
+      "grid": 9.489583333333334,
+      "grid2": 9.458333333333334,
+      "seed91": 9.3125,
+      "seed92": 9.4375
+    }
+  },
+  "freeze_sha256": "a4496b5272fa05cfc018ca0195301e7e8f124457c3ffbe6c4247638e3ac8b930",
+  "blind_sha256": "ec217020e8401b87dc010862f74fde2a55b9c4f7a194b92b268e96866b056749",
+  "native_results_sha256": "5d04281420f2d9c8560e87930b8db7665471df5bac5a5c5257a0affccfb69628",
+  "Lean_cert_sha256": "a3fcf1c911856071ef4b1b1a11bc26c84ca3efa983b4f03cbff662ee0bb68c29"
+}
